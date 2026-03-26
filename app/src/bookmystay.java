@@ -13,7 +13,7 @@ public class bookmystay {
         System.out.println("===============================================");
 
         System.out.println();
-        System.out.println("Welcome to the Book My Stay Application!");
+        System.out.println(" Welcome to the Book My Stay Application!");
         System.out.println("The system has started successfully.");
 
         System.out.println();
